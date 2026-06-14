@@ -1,0 +1,9 @@
+services:
+  chol:
+    build: .
+    container_name: chol-expr
+    volumes:
+      - ./data:/app/data
+      - ./results:/app/results
+      - ./figures:/app/figures
+    command: ["python", "run_pipeline.py"]

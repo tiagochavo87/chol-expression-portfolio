@@ -1,0 +1,16 @@
+# dados brutos (nao versionar - baixados do GDC)
+data/
+*.tsv
+
+# resultados grandes (opcional: pode versionar tabelas pequenas)
+results/normalized_counts.csv
+results/counts_matrix.csv
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
