@@ -76,7 +76,6 @@ reforça o valor de abordagens multiômicas.
 ├── 02_build_matrix.py     # matriz de contagens + mapa de nomes
 ├── 03_deseq.py            # expressão diferencial (PyDESeq2)
 ├── 04_plots.py            # volcano + heatmap simples
-├── 05_figure.py           # figura composta (versão inicial)
 ├── 06_variants.py         # variantes de volcano e heatmap
 ├── 07_targets.py          # heatmap dos alvos acionáveis
 ├── 08_composite.py        # figura composta final (publicação)
